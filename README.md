@@ -35,9 +35,7 @@ On an empty inventory, open **Option 7 (Pharmacy admin panel)** and run **Option
 ## Testing
 Passed 24 scripted test cases across three consecutive sessions (including AddressSanitizer and UndefinedBehaviorSanitizer checks).
 
-## Team (Batch 17)
-- Bogaraju Shivacharan (`26881A1249`)
-- Premnath Shravani (`26881A1250`)
+## Batch 17
 - Pulijala Shrihaan (`26881A1251`)
 
 Course Facilitator: Mr. P. Dastagiri Reddy, Assistant Professor, Department of IT
